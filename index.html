@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>俺の最強のウェブサイト</title>
+</head>
+<body style="background-color: #2f00ff; color: #fc0000; font-family: sans-serif; text-align: center; padding-top: 50px;">
+
+    <h1>tototohage
+</h1>
+ <img id="myImage" src="photo.jpg" alt="テスト画像" style="width: 300px; border-radius: 10px; margin: 20px 0; display: block; margin-left: auto; margin-right: auto;">
+
+    <button onclick="changeImage()" class="gaming-btn" style="
+        background-color: #1a1a1a;
+        color: #00ff66;
+        font-size: 18px;
+        font-weight: bold;
+        padding: 12px 24px;
+        border: 2px solid #00ff66;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 0 15px #00ff66, inset 0 0 10px rgba(0, 255, 102, 0.2);
+        margin-bottom: 20px;
+        text-shadow: 0 0 5px #00ff66;
+    "
+    onmouseover="this.style.boxShadow='0 0 30px #00ff66, 0 0 50px #00ff66'; this.style.backgroundColor='#00ff66'; this.style.color='#1a1a1a';"
+    onmouseout="this.style.boxShadow='0 0 15px #00ff66, inset 0 0 10px rgba(0, 255, 102, 0.2)'; this.style.backgroundColor='#1a1a1a'; this.style.color='#00ff66';"
+    >
+        ⚡ ハイパースペシャルボタン ⚡
+    </button>
+
+    <script>
+        function changeImage() {
+            // 現在表示されている画像の名前をチェックする
+            let img = document.getElementById('myImage');
+           
+            if (img.src.match("photo.jpg")) {
+                // photo.jpg だったら photo2.jpg に変える
+                img.src = "photo2.jpg";
+            } else {
+                // そうじゃなければ photo.jpg に戻す
+                img.src = "photo.jpg";
+            }
+        }
+    </script>
+    <p>totoのためのwebサイトだぜ(^▽^)/</p>
+   
+    <hr style="border: 1px solid #333; width: 50%;">
+<p>
+    <a href="https://www.youtube.com" target="_blank" style="color: #ff0055; font-weight: bold; text-decoration: none; border-bottom: 2px solid #ff0055; padding-bottom: 3px;">
+        👉 YouTubeを開く
+    </a>
+</p>
+<p>
+    <a href="https://daizu-3389.github.io/-ch-/" target="_blank" style="color: #ff0055; font-weight: bold; text-decoration: none; border-bottom: 2px solid #ff0055; padding-bottom: 3px;">
+        👉 totochを開く
+    </a>
+</p>
+</body>
+</html>
